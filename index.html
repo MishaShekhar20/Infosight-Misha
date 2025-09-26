@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sophie</title>
+  <link rel="stylesheet" href="style.css">
+  <link
+ href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+rel="stylesheet"
+/>
+</head>
+<body>
+  <div id="particles-js"></div> 
+
+  <div id="left">
+    <div id="expand-menu">
+      <i class="ri-menu-2-line"></i>
+    </div>
+    <div class="new-chat-btn">
+      <button id="new-chat-button"><i class="ri-chat-new-line"></i> New Chat</button>
+    </div>
+    <div id="chat-list-menu">
+      <h4>Previous Chats <i class="ri-delete-bin-5-line" id="delete-chat-icon"></i></h4>
+      <ul id="chat-list"></ul>
+    </div>
+    <div id="file-menu">
+      <h4>Attached Files</h4>
+      <ul id="file-list"></ul>
+    </div>
+  </div>
+  <div id="right">
+    <div class="chatbot-container">
+      <div class="chatbot-header">
+        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=700&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTJ8fGdpcmx8ZW58MHx8MHx8fDA%3D">
+        <h4>Sophie</h4>
+        <div class="toggle">
+          <button id="toggle-button">
+            <i class="ri-toggle-fill"></i>
+          </button>
+        </div>
+      </div>
+      <div id="sent" class="welcome-screen">
+        <h1>Welcome! What's on your mind today?</h1>
+      </div>
+      <div class="chatbot-messages" id="chatbot">
+      </div>
+      <div class="chatbot-input">
+        <i class="ri-attachment-line" id="attach-icon"></i>
+        <!-- <input type="text" placeholder="Type a message..."> -->
+        <textarea placeholder="Type a message..." rows="1"></textarea>
+        <i id="send" class="ri-send-plane-2-fill"></i>
+      </div>
+    </div>
+  </div> 
+  <script src = "app.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script>
+    particlesJS.load('particles-js', 'particles.json', function() {
+      console.log('particles.js loaded - callback');
+    });
+  </script>
+</body>
+</html>
